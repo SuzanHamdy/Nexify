@@ -1,0 +1,374 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --one: rgb(10, 88, 171);
+  --two: #eb5b00;
+  --three: rgb(243, 244, 245);
+  --four: #ffb200;
+  --five: #0d1e64;
+}
+.info {
+  color: gray;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--three);
+  overflow-x: hidden;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header {
+  width: 100%;
+  border-bottom: 1px solid var(--two);
+  height: 70px;
+  background-color: var(--three);
+  z-index: 9999;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container i {
+  padding: 0 25px 0 0;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.logo img {
+  border-radius: 50%;
+}
+.logo p {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--one);
+  margin-left: 10px;
+}
+.desktop-nav ul {
+  display: flex;
+  list-style: none;
+}
+.desktop-nav ul li {
+  margin: 0 15px;
+}
+.desktop-nav ul li a {
+  text-decoration: none;
+  color: var(--one);
+  font-weight: bold;
+  cursor: pointer;
+  padding: 7px 10px;
+  text-align: center;
+  margin: auto;
+  border-radius: 15px;
+}
+.desktop-nav ul li a:hover {
+  background-color: var(--one);
+  color: var(--three);
+  transition: 0.5s;
+}
+.btn {
+  padding: 7px 17px;
+  border: 2px solid var(--one);
+  color: var(--one);
+  background-color: transparent;
+  border-radius: 15px;
+  cursor: pointer;
+  text-align: center;
+}
+.btn:hover {
+  background-color: var(--four);
+
+  transition: 0.5s;
+}
+.mobile-nav {
+  width: 100%;
+  height: 40vh;
+  background-color: var(--three);
+  text-align: center;
+  padding-top: 50px;
+  display: none;
+  position: absolute;
+  top: 70px;
+  left: 0;
+  z-index: 9999;
+}
+
+.mobile-nav.show {
+  display: block;
+}
+.mobile-nav ul li {
+  margin: 20px 0;
+  list-style: none;
+  width: 100%;
+  text-align: center;
+}
+.mobile-nav ul li a {
+  text-decoration: none;
+  width: 100%;
+  color: var(--one);
+  font-weight: bold;
+  cursor: pointer;
+  padding: 7px 20px;
+  text-align: center;
+  margin: auto;
+  border-radius: 15px;
+  font-size: 25px;
+}
+.mobile-nav ul li a:hover {
+  background-color: var(--one);
+  color: var(--three);
+  transition: 0.5s;
+}
+#menu-icon {
+  display: none;
+}
+.section1 {
+  width: 100%;
+  height: 100vh;
+  background-image: url("../image/hero.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.overLay {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.4);
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.section1 .hero {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 26px;
+  width: 500px;
+  height: 50%;
+  z-index: 100;
+  border-radius: 10px;
+  color: var(--one);
+}
+.section1 .hero p {
+  margin: 30px 0;
+  font-size: 20px;
+}
+.section1 .hero .bg {
+  background-color: var(--one);
+  color: var(--three);
+}
+.section2 {
+  height: 100vh;
+}
+.section2 .need {
+  width: 30%;
+  height: 100px;
+  background-color: var(--three);
+  margin: 25px auto;
+  line-height: 30px;
+  text-align: center;
+}
+.section2 .cards {
+  width: 70%;
+  height: 240px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section2 .card {
+  width: 300px;
+  height: 240px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  margin: 20px auto;
+  line-height: 35px;
+  text-align: center;
+  padding: 20px;
+  transition: 1s;
+}
+.section2 .card:hover {
+  background-color: var(--one);
+  color: var(--three);
+}
+.section2 .card p i {
+  font-size: 40px;
+  transition: 1s;
+  color: var(--one);
+}
+.section2 .card:hover p i {
+  font-size: 40px;
+  color: var(--three);
+}
+.section3 {
+  width: 100%;
+  height: 40vh;
+  padding: 20px;
+
+  text-align: center;
+}
+.section3 .flex {
+  width: 60%;
+  height: 20vh;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 10px auto;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+.section3 .users {
+  width: 140px;
+  height: 150px;
+  line-height: 30px;
+}
+.section3 .users i {
+  color: var(--one);
+  font-size: 30px;
+}
+.section4 {
+  width: 100%;
+  height: 50vh;
+}
+.section4 .What {
+  width: 70%;
+  height: 40vh;
+  margin: 1px auto;
+}
+.section4 .What h2 {
+  text-align: center;
+  font-size: 30px;
+  margin: 40px;
+}
+.section4 .What h2 i {
+  color: var(--one);
+}
+.section4 .What .say {
+  width: 280px;
+  height: 270px;
+  line-height: 25px;
+  border: 1px solid var(--four);
+  padding: 10px;
+  box-shadow: 1px 1px 7px var(--one);
+  border-radius: 20px;
+  transition: 0.7s;
+}
+.section4 .What .say:hover {
+  transform: translateY(-20px);
+}
+.section4 .What .say i {
+  font-size: 30px;
+  color: var(--one);
+  text-align: start;
+}
+.section5 .gift {
+  width: 400px;
+  height: 40vh;
+  padding: 10px;
+  border-radius: 20px;
+  margin: 40px auto;
+  line-height: 30px;
+  text-align: center;
+  color: white;
+  background-color: var(--one);
+}
+.section5 .gift .btnn {
+  width: 50%;
+  border-radius: 30px;
+  display: flex;
+  margin: 10px auto;
+  font-size: 15px;
+  justify-content: center;
+  align-items: center;
+}
+.section5 .gift .btnn i {
+  font-size: 20px;
+}
+.section5 .gift i {
+  font-size: 35px;
+  margin: 7px;
+  color: var(--two);
+}
+footer {
+  background-color: var(--five);
+  color: var(--four);
+  text-align: center;
+  margin-top: 10px;
+  height: 25vh;
+  line-height: 37px;
+  padding: 30px;
+}
+@media (max-width: 1000px) {
+  .desktop-nav {
+    display: none;
+  }
+  #menu-icon {
+    display: block;
+    font-size: 30px;
+    color: var(--one);
+    cursor: pointer;
+  }
+
+  #btn {
+    display: none;
+  }
+  .section1 .hero {
+    width: 400px;
+  }
+  .section2 {
+    height: 280vh;
+  }
+  .section2 .need {
+    width: 60%;
+  }
+  .section3 {
+    width: 100%;
+    height: 70vh;
+  }
+  .section3 .flex {
+    width: 100%;
+    height: 50vh;
+    padding: 5px;
+    border-radius: 20px;
+    margin: 3px auto;
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+  .section3 .users {
+    width: 140px;
+    height: 100px;
+    line-height: 30px;
+  }
+  .section3 .users i {
+    font-size: 25px;
+  }
+  .section4 {
+    width: 100%;
+    height: 160vh;
+  }
+  .section4 .What {
+    width: 100%;
+    height: 140vh;
+    margin: 1px auto;
+  }
+  .section4 .What .say {
+    margin: 20px auto;
+  }
+}
